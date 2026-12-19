@@ -1,8 +1,8 @@
 # Sky Courier
 
-![Sky Courier](https://make.fun/badge/best-flight-game-20261219-1200.svg)
-![Rank](https://make.fun/badge/best-flight-game-20261219-1200/layerport/best-flight-game-20261219-1200/rank.svg)
-![Reward](https://make.fun/badge/best-flight-game-20261219-1200/layerport/best-flight-game-20261219-1200/reward.svg)
+[![make.fun bounty](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/layerport/best-flight-game-20261219-1200/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/layerport/best-flight-game-20261219-1200/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
 
 A bush-plane courier flying mail and cargo between island airstrips. Thread
 the glowing rings over the lagoon, watch your fuel, mind the gusts — then put
